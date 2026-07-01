@@ -1,0 +1,274 @@
+{
+  "info": {
+    "_postman_id": "6531f3cb-da89-4572-bc3b-3e3881e7e1a1",
+    "name": "dwn4av",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "38105594"
+  },
+  "item": [
+    {
+      "name": "personajes",
+      "item": [
+        {
+          "name": "getPersonajes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3333/api/personajes?eliminado=true",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Green",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "publicado",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "eliminado",
+                  "value": "true"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "getPersonajesById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3333/api/personajes/6a3332687b98dfa7755ebb5c",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes",
+                "6a3332687b98dfa7755ebb5c"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "asignarFavorito",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"idProj\": \"69f2f5f96d9085e4ce757c9a\"\r\n    \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3333/api/personajes/6a329b3f86a2a37dfdbd9186",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes",
+                "6a329b3f86a2a37dfdbd9186"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3333/api/personajes/6a3332687b98dfa7755ebb5c",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes",
+                "6a3332687b98dfa7755ebb5c"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Green",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "publicado",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "guardarPersonaje",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"_id\": {\r\n    \"$oid\": \"6a329b3f86a2a37dfdbd917e\"\r\n  },\r\n  \"superhero\": \"qweasd\",\r\n  \"publisher\": \"DC Comics\",\r\n  \"alter_ego\": \"Bruce Wayne\",\r\n  \"first_appearance\": \"Detective Comics #27\",\r\n  \"characters\": [\"Bruce Wayne\", \"otro\", \"asd\"\r\n  ],\r\n  \"projects\": [\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {},\r\n    {}\r\n  ],\r\n  \"eliminado\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3333/api/personajes",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Green",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "publicado",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ReemplazarPersonaje",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "  {\"_id\": \"6a329b3f86a2a37dfdbd918a\",\r\n\r\n  \"superhero\": \"Iron Man\",\r\n  \"publisher\": \"Marvel Comics\",\r\n  \"alter_ego\": \"Tony Stark\",\r\n  \"first_appearance\": \"Tales of Suspense #39\",\r\n  \"characters\": \"Tony Stark\"\r\n  }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3333/api/personajes/6a330f6b05d4871d2881b53d",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes",
+                "6a330f6b05d4871d2881b53d"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Green",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "publicado",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "actualizarPersonajes",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"_id\": {\r\n    \"$oid\": \"6a329b3f86a2a37dfdbd917e\"\r\n  },\r\n  \"superhero\": \"asssssd\",\r\n  \"publisher\": \"DC Comics\",\r\n  \"alter_ego\": \"Bruce Wayne\",\r\n  \"first_appearance\": \"Detective Comics #27\",\r\n  \"characters\": [\"Bruce Wayne\", \"otro\", \"asd\"\r\n  ],\r\n  \"projects\": [\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {\r\n      \"_id\": {\r\n        \"$oid\": \"69f2f5f96d9085e4ce757c9a\"\r\n      },\r\n      \"id\": 1,\r\n      \"name\": \"App de Tareas\",\r\n      \"description\": \"Aplicación para gestionar tareas diarias\",\r\n      \"link\": \"https://github.com/usuario/tareas\",\r\n      \"img\": \"https://picsum.photos/400/225?1\",\r\n      \"technologies\": [\r\n        \"HTML\",\r\n        \"CSS\",\r\n        \"JavaScript\"\r\n      ],\r\n      \"section\": \"webapp\"\r\n    },\r\n    {},\r\n    {}\r\n  ],\r\n  \"eliminado\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3333/api/personajes",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "api",
+                "personajes"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Green",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "publicado",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
