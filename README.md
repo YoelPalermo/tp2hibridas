@@ -1,4 +1,4 @@
-# Trabajo Práctico Final - Aplicaciones Híbridas
+# Trabajo Práctico  - Aplicaciones Híbridas
 
 ## Descripción
 
